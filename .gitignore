@@ -1,0 +1,8 @@
+# Ignore Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Ignore the local plugins/modules cache
+.terraform/
